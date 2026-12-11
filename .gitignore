@@ -9,3 +9,5 @@ dist
 npm-debug.log*
 
 public/bukang/config.js
+
+public/court-ace/config.json
