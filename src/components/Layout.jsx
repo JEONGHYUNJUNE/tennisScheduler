@@ -1,3 +1,4 @@
+import AppAccessTracker from './AppAccessTracker'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import NotificationMenu from './NotificationMenu'
@@ -377,6 +378,7 @@ export default function Layout() {
 
   return (
     <div className={`app-shell ${isKeyboardOpen ? 'keyboard-open' : ''} ${isChatRoomRoute ? 'chat-route' : ''}`} ref={shellRef}>
+      <AppAccessTracker />
       <header className="site-header">
         <div className="header-main">
           <Link className="brand" to="/" aria-label="ONS TENNIS 홈">
