@@ -55,6 +55,8 @@ function NavIcon({ type }) {
     )
   }
 
+  if (type === 'finance') return <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3" /><path d="M3 9h18M15 14h6M16 14v2" /></svg>
+
   if (type === 'tv') {
     return (
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -390,7 +392,7 @@ export default function Layout() {
           <NavLink to="/events" end>일정</NavLink>
           <NavLink to="/members">멤버</NavLink>
           <NavLink to="/ranking">랭킹</NavLink>
-          <NavLink to="/tennis-news">테니스TV</NavLink>
+          <NavLink to="/finance">회비</NavLink>
           {isAdmin && <NavLink to="/admin/members">멤버관리</NavLink>}
           <NavLink to="/free-opinions">
             <span>소통</span>
@@ -414,7 +416,7 @@ export default function Layout() {
         </div>
         <nav className="mobile-quick-nav" aria-label="빠른 메뉴">
           <NavLink to="/ranking"><NavIcon type="ranking" /><span>랭킹</span></NavLink>
-          <NavLink to="/tennis-news"><NavIcon type="tv" /><span>테니스TV</span></NavLink>
+          <NavLink to="/finance"><NavIcon type="finance" /><span>회비</span></NavLink>
           {isAdmin && <NavLink to="/admin/members"><NavIcon type="admin" /><span>관리</span></NavLink>}
           <NavLink to="/free-opinions">
             <NavIcon type="talk" />

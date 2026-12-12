@@ -1,3 +1,4 @@
+import FinancePage from './pages/FinancePage'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import AppUpdatePrompt from './components/AppUpdatePrompt'
 import Layout from './components/Layout'
@@ -60,6 +61,7 @@ export default function App() {
             <Route path="/group-chats/:roomId" element={<GroupChatRoomPage />} />
             <Route path="/mypage" element={<MyPage />} />
             <Route path="/ranking" element={<RankingPage />} />
+            <Route path="/finance" element={<FinancePage />} />
             <Route path="/tennis-news" element={<TennisNewsPage />} />
             <Route path="/free-opinions" element={<FreeOpinionPage />} />
             <Route path="/diary" element={<DiaryPage />} />
